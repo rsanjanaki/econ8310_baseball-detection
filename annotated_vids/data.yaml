@@ -1,0 +1,5 @@
+path: /Users/roya/Desktop/Forecasting/Final Project/Final Project/annotated_vids
+train: images/train
+val: images/val
+names:
+  0: baseball

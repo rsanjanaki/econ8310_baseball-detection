@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+ENV/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# YOLO/ML
+runs/
+*.pt
+*.weights
+*.onnx
+
+# OS
+.DS_Store
+.Trash/
+
+# Temporary files
+annotated_vids/_temp_frames/
+
+# Large datasets - excluded to keep repo size manageable
+annotated_vids/images/
+test_vids/
